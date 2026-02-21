@@ -1,0 +1,23 @@
+{
+  "name": "gcc-news-to-slack",
+  "version": "1.0.0",
+  "description": "Fetches news from Gulf News, Reuters Middle East, and Economy Middle East and posts to Slack",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test src/__tests__/*.test.js",
+    "lint": "eslint src/ index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "node-cron": "^3.0.3",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "eslint": "^10.0.1"
+  },
+  "license": "MIT"
+}
